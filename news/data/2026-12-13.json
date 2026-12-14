@@ -1,0 +1,695 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13T22:23:38-05:00",
+ "feeds": [],
+ "rankings": [
+  {
+   "source": "hn",
+   "name": "Hacker News 24 小时最高分",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "50872798",
+     "title": "Ask HN: What are you optimistic about?",
+     "url": "https://news.ycombinator.com/item?id=50872798",
+     "note": "625 points",
+     "discuss": {
+      "label": "1194 评论",
+      "url": "https://news.ycombinator.com/item?id=50872798"
+     },
+     "score": 625,
+     "comments": 1194,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50875995",
+     "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+     "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+     "note": "467 points",
+     "discuss": {
+      "label": "666 评论",
+      "url": "https://news.ycombinator.com/item?id=50875995"
+     },
+     "score": 467,
+     "comments": 666,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50876802",
+     "title": "First steps on a new server",
+     "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+     "note": "436 points",
+     "discuss": {
+      "label": "204 评论",
+      "url": "https://news.ycombinator.com/item?id=50876802"
+     },
+     "score": 436,
+     "comments": 204,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50874752",
+     "title": "Disappearing White Christmas",
+     "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+     "note": "399 points",
+     "discuss": {
+      "label": "227 评论",
+      "url": "https://news.ycombinator.com/item?id=50874752"
+     },
+     "score": 399,
+     "comments": 227,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50880229",
+     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+     "url": "https://gravitylinux.org/blog/m4-release/",
+     "note": "395 points",
+     "discuss": {
+      "label": "185 评论",
+      "url": "https://news.ycombinator.com/item?id=50880229"
+     },
+     "score": 395,
+     "comments": 185,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50875702",
+     "title": "Apple's password reset was offline with error 503",
+     "url": "https://iforgot.apple.com/",
+     "note": "372 points",
+     "discuss": {
+      "label": "217 评论",
+      "url": "https://news.ycombinator.com/item?id=50875702"
+     },
+     "score": 372,
+     "comments": 217,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50879862",
+     "title": "AI is writing the equivalent of the public internet every 15 days",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "note": "364 points",
+     "discuss": {
+      "label": "243 评论",
+      "url": "https://news.ycombinator.com/item?id=50879862"
+     },
+     "score": 364,
+     "comments": 243,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50873078",
+     "title": "Memory safe C and C++, checked at compile time",
+     "url": "https://safe-c-project.github.io/",
+     "note": "340 points",
+     "discuss": {
+      "label": "245 评论",
+      "url": "https://news.ycombinator.com/item?id=50873078"
+     },
+     "score": 340,
+     "comments": 245,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50876644",
+     "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+     "note": "314 points",
+     "discuss": {
+      "label": "147 评论",
+      "url": "https://news.ycombinator.com/item?id=50876644"
+     },
+     "score": 314,
+     "comments": 147,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50875205",
+     "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+     "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+     "note": "267 points",
+     "discuss": {
+      "label": "121 评论",
+      "url": "https://news.ycombinator.com/item?id=50875205"
+     },
+     "score": 267,
+     "comments": 121,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50876782",
+     "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+     "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+     "note": "267 points",
+     "discuss": {
+      "label": "41 评论",
+      "url": "https://news.ycombinator.com/item?id=50876782"
+     },
+     "score": 267,
+     "comments": 41,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50876124",
+     "title": "Ask HN: Best podcasts of 2026?",
+     "url": "https://news.ycombinator.com/item?id=50876124",
+     "note": "228 points",
+     "discuss": {
+      "label": "305 评论",
+      "url": "https://news.ycombinator.com/item?id=50876124"
+     },
+     "score": 228,
+     "comments": 305,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50880412",
+     "title": "Global Azure Outage",
+     "url": "https://azure.status.microsoft/en-us/status",
+     "note": "209 points",
+     "discuss": {
+      "label": "46 评论",
+      "url": "https://news.ycombinator.com/item?id=50880412"
+     },
+     "score": 209,
+     "comments": 46,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50879762",
+     "title": "Google Fi adds Verizon as a second 5G network",
+     "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+     "note": "205 points",
+     "discuss": {
+      "label": "148 评论",
+      "url": "https://news.ycombinator.com/item?id=50879762"
+     },
+     "score": 205,
+     "comments": 148,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "50877748",
+     "title": "Rust Needs to Decentralize",
+     "url": "https://jyn.dev/rust-needs-to-decentralize/",
+     "note": "189 points",
+     "discuss": {
+      "label": "114 评论",
+      "url": "https://news.ycombinator.com/item?id=50877748"
+     },
+     "score": 189,
+     "comments": 114,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    }
+   ],
+   "fetched": "2026-12-13T22:23:38-05:00",
+   "history": true
+  },
+  {
+   "source": "github-trending",
+   "name": "GitHub Trending（今日）",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "mksglu/context-mode",
+     "title": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode",
+     "note": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.  (JavaScript · +1,059⭐ 今日)",
+     "stars": 1059,
+     "lang": "JavaScript",
+     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+     "mark": "streak",
+     "streak": 5,
+     "firstSeen": "2026-12-09"
+    },
+    {
+     "id": "DietrichGebert/ponytail",
+     "title": "DietrichGebert/ponytail",
+     "url": "https://github.com/DietrichGebert/ponytail",
+     "note": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.  (JavaScript · +1,316⭐ 今日)",
+     "stars": 1316,
+     "lang": "JavaScript",
+     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "cloudflare/security-audit-skill",
+     "title": "cloudflare/security-audit-skill",
+     "url": "https://github.com/cloudflare/security-audit-skill",
+     "note": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings  (JavaScript · +820⭐ 今日)",
+     "stars": 820,
+     "lang": "JavaScript",
+     "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "twobirdsfly/Hentai-Park",
+     "title": "twobirdsfly/Hentai-Park",
+     "url": "https://github.com/twobirdsfly/Hentai-Park",
+     "note": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls  (TypeScript · +1,646⭐ 今日)",
+     "stars": 1646,
+     "lang": "TypeScript",
+     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "koala73/worldmonitor",
+     "title": "koala73/worldmonitor",
+     "url": "https://github.com/koala73/worldmonitor",
+     "note": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.  (TypeScript · +604⭐ 今日)",
+     "stars": 604,
+     "lang": "TypeScript",
+     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "KeygraphHQ/shannon",
+     "title": "KeygraphHQ/shannon",
+     "url": "https://github.com/KeygraphHQ/shannon",
+     "note": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.  (TypeScript · +83⭐ 今日)",
+     "stars": 83,
+     "lang": "TypeScript",
+     "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "AlexsJones/llmfit",
+     "title": "AlexsJones/llmfit",
+     "url": "https://github.com/AlexsJones/llmfit",
+     "note": "Hundreds of models & providers. One command to find what runs on your hardware.  (Rust · +202⭐ 今日)",
+     "stars": 202,
+     "lang": "Rust",
+     "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "NousResearch/hermes-agent",
+     "title": "NousResearch/hermes-agent",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "note": "The agent that grows with you  (Python · +576⭐ 今日)",
+     "stars": 576,
+     "lang": "Python",
+     "desc": "The agent that grows with you",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "shiyu-coder/Kronos",
+     "title": "shiyu-coder/Kronos",
+     "url": "https://github.com/shiyu-coder/Kronos",
+     "note": "Kronos: A Foundation Model for the Language of Financial Markets  (Python · +67⭐ 今日)",
+     "stars": 67,
+     "lang": "Python",
+     "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "MervinPraison/PraisonAI",
+     "title": "MervinPraison/PraisonAI",
+     "url": "https://github.com/MervinPraison/PraisonAI",
+     "note": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.  (Python · +31⭐ 今日)",
+     "stars": 31,
+     "lang": "Python",
+     "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "antoniaci/blackbird",
+     "title": "antoniaci/blackbird",
+     "url": "https://github.com/antoniaci/blackbird",
+     "note": "An OSINT tool to search for accounts by username and email in social networks.  (Python · +67⭐ 今日)",
+     "stars": 67,
+     "lang": "Python",
+     "desc": "An OSINT tool to search for accounts by username and email in social networks.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "abhinavxd/libredesk",
+     "title": "abhinavxd/libredesk",
+     "url": "https://github.com/abhinavxd/libredesk",
+     "note": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.  (Go · +134⭐ 今日)",
+     "stars": 134,
+     "lang": "Go",
+     "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    }
+   ],
+   "fetched": "2026-12-13T22:23:38-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-models",
+   "name": "Hugging Face 热门模型",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "Qwen/Qwen4-35B-A3B",
+     "title": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "note": "image-text-to-text · ❤ 9327",
+     "likes": 9327,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 10,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "note": "image-text-to-text · ❤ 2097",
+     "likes": 2097,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 7,
+     "firstSeen": "2026-12-07"
+    },
+    {
+     "id": "unsloth/Qwen4-35B-A3B-GGUF",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "note": "image-text-to-text · ❤ 3770",
+     "likes": 3770,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 10,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "note": "image-text-to-text · ❤ 3478",
+     "likes": 3478,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 8,
+     "firstSeen": "2026-12-06"
+    },
+    {
+     "id": "ideogram-ai/Ideogram-4.6-dev",
+     "title": "ideogram-ai/Ideogram-4.6-dev",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+     "note": "image-to-image · ❤ 1018",
+     "likes": 1018,
+     "tag": "image-to-image",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "CohereLabs/cohere-transcribe-2.0",
+     "title": "CohereLabs/cohere-transcribe-2.0",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "note": "automatic-speech-recognition · ❤ 976",
+     "likes": 976,
+     "tag": "automatic-speech-recognition",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-08"
+    },
+    {
+     "id": "Nanbeige/Nanbeige4.3-3B",
+     "title": "Nanbeige/Nanbeige4.3-3B",
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+     "note": "text-generation · ❤ 1399",
+     "likes": 1399,
+     "tag": "text-generation",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "ACE-Music/ACE-Music-V1-Flash",
+     "title": "ACE-Music/ACE-Music-V1-Flash",
+     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+     "note": "text-to-audio · ❤ 613",
+     "likes": 613,
+     "tag": "text-to-audio",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "note": "image-to-image · ❤ 828",
+     "likes": 828,
+     "tag": "image-to-image",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "baidu/Unlimited-SVG",
+     "title": "baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "note": "image-text-to-text · ❤ 3251",
+     "likes": 3251,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 13,
+     "firstSeen": "2026-12-01"
+    }
+   ],
+   "fetched": "2026-12-13T22:23:38-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-spaces",
+   "name": "Hugging Face 热门 Spaces",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "hf-Asdqqq/wan2-2-i2v-v3",
+     "title": "hf-Asdqqq/wan2-2-i2v-v3",
+     "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+     "note": "gradio · ❤ 463",
+     "likes": 463,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "harness-hub/harness-leaderboard",
+     "title": "harness-hub/harness-leaderboard",
+     "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+     "note": "docker · ❤ 804",
+     "likes": 804,
+     "tag": "docker",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-08"
+    },
+    {
+     "id": "baidu/Unlimited-SVG",
+     "title": "baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+     "note": "gradio · ❤ 315",
+     "likes": 315,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 12,
+     "firstSeen": "2026-12-02"
+    },
+    {
+     "id": "CohereLabs/cohere-transcribe-2.0",
+     "title": "CohereLabs/cohere-transcribe-2.0",
+     "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+     "note": "gradio · ❤ 148",
+     "likes": 148,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "hugging-apps/bfs-best-face-swap",
+     "title": "hugging-apps/bfs-best-face-swap",
+     "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+     "note": "gradio · ❤ 1339",
+     "likes": 1339,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "note": "gradio · ❤ 442",
+     "likes": 442,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 15,
+     "firstSeen": "2026-11-29"
+    }
+   ],
+   "fetched": "2026-12-13T22:23:38-05:00",
+   "history": true
+  },
+  {
+   "source": "producthunt",
+   "name": "Product Hunt",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "https://www.producthunt.com/products/rigvane",
+     "title": "Rigvane",
+     "url": "https://www.producthunt.com/products/rigvane",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "https://www.producthunt.com/products/artifactkit",
+     "title": "ArtifactKit",
+     "url": "https://www.producthunt.com/products/artifactkit",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "https://www.producthunt.com/products/treehouse-2",
+     "title": "Treehouse",
+     "url": "https://www.producthunt.com/products/treehouse-2",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "https://www.producthunt.com/products/cabincrm",
+     "title": "CabinCRM",
+     "url": "https://www.producthunt.com/products/cabincrm",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "https://www.producthunt.com/products/softsync",
+     "title": "SoftSync",
+     "url": "https://www.producthunt.com/products/softsync",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "https://www.producthunt.com/products/docsalot-2",
+     "title": "DocsAlot Support Widget",
+     "url": "https://www.producthunt.com/products/docsalot-2",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "https://www.producthunt.com/products/bloop-gentle-weight-tracker",
+     "title": "Bloop: Gentle Weight Tracker",
+     "url": "https://www.producthunt.com/products/bloop-gentle-weight-tracker",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "https://www.producthunt.com/products/matter-mail",
+     "title": "Matter Mail",
+     "url": "https://www.producthunt.com/products/matter-mail",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "https://www.producthunt.com/products/yprompt",
+     "title": "yPrompt",
+     "url": "https://www.producthunt.com/products/yprompt",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    },
+    {
+     "id": "https://www.producthunt.com/products/scrubimail",
+     "title": "ScrubiMail",
+     "url": "https://www.producthunt.com/products/scrubimail",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-13"
+    }
+   ],
+   "fetched": "2026-12-13T22:23:38-05:00",
+   "history": true
+  }
+ ],
+ "status": [
+  {
+   "source": "linuxdo",
+   "name": "LINUX DO 今日热门",
+   "kind": "error",
+   "message": "HTTP 403, curl 也失败（exit 22），可能是 IP 被拦"
+  }
+ ]
+}

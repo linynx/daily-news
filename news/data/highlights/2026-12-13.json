@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13T22:23:39-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "mksglu/context-mode",
+   "title": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "why": "GitHub 第 1、今日 +1059★；Free, local plugin that keeps tool output out of your coding…",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/mksglu/context-mode",
+     "title": "mksglu/context-mode",
+     "rank": 1,
+     "score": 1059,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "Ask HN: What are you optimistic about?",
+   "title": "Ask HN: What are you optimistic about?",
+   "url": "https://news.ycombinator.com/item?id=50872798",
+   "why": "HN 第 1、625 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://news.ycombinator.com/item?id=50872798",
+     "title": "Ask HN: What are you optimistic about?",
+     "rank": 1,
+     "score": 625,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "Qwen/Qwen4-35B-A3B",
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "why": "HF 模型 第 1、❤9327",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "title": "Qwen/Qwen4-35B-A3B",
+     "rank": 1,
+     "score": 9327,
+     "score_kind": "likes"
+    },
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "rank": 2,
+     "score": 2097,
+     "score_kind": "likes"
+    },
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "rank": 3,
+     "score": 3770,
+     "score_kind": "likes"
+    },
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "rank": 4,
+     "score": 3478,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "hf-Asdqqq/wan2-2-i2v-v3",
+   "title": "hf-Asdqqq/wan2-2-i2v-v3",
+   "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+   "why": "HF Spaces 第 1、❤463",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+     "title": "hf-Asdqqq/wan2-2-i2v-v3",
+     "rank": 1,
+     "score": 463,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "Rigvane",
+   "title": "Rigvane",
+   "url": "https://www.producthunt.com/products/rigvane",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/rigvane",
+     "title": "Rigvane",
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
