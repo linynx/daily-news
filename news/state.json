@@ -48,7 +48,16 @@
    "https://openai.com/business/learn/pr-scans-demo",
    "https://openai.com/index/people-must-remain-in-control-of-the-future"
   ],
-  "last_new": "2026-12-12"
+  "last_new": "2026-12-12",
+  "alerted": [
+   "https://openai.com/index/norad-tracks-santa-2026",
+   "https://openai.com/index/meet-skydive",
+   "https://openai.com/index/preserving-human-understanding",
+   "https://openai.com/index/is-insurance-the-answer",
+   "https://openai.com/business/customer-stories/mixi-codex",
+   "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+  ]
  },
  "anthropic": {
   "seen": [
@@ -65,7 +74,8 @@
    "/news/s1-sec",
    "/news/donating-agent-skills-to-the-agentic-ai-foundation"
   ],
-  "last_new": "2026-12-11"
+  "last_new": "2026-12-11",
+  "alerted": []
  },
  "claude-blog": {
   "seen": [
@@ -99,7 +109,13 @@
    "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
    "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
   ],
-  "last_new": "2026-12-12"
+  "last_new": "2026-12-12",
+  "alerted": [
+   "https://claude.com/resources/articles/introducing-reseller-program",
+   "https://claude.com/resources/articles/make-widgets",
+   "https://claude.com/resources/articles/auto-model-router",
+   "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
+  ]
  },
  "claude-dev": {
   "seen": [
@@ -115,7 +131,8 @@
    "/blog/getting-started-with-claude-code-mods/",
    "/blog/building-effective-agent-automations/"
   ],
-  "last_new": "2026-12-09"
+  "last_new": "2026-12-09",
+  "alerted": []
  },
  "kexue": {
   "seen": [

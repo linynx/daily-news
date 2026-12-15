@@ -1,0 +1,101 @@
+[
+ {
+  "id": "https://openai.com/index/norad-tracks-santa-2026",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "url": "https://openai.com/index/norad-tracks-santa-2026",
+  "note": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday ",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://openai.com/index/meet-skydive",
+  "title": "Meet Skydive",
+  "url": "https://openai.com/index/meet-skydive",
+  "note": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://openai.com/index/preserving-human-understanding",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "note": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://openai.com/index/is-insurance-the-answer",
+  "title": "Is insurance the answer?",
+  "url": "https://openai.com/index/is-insurance-the-answer",
+  "note": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/mixi-codex",
+  "title": "How teams across MIXI build software with Codex",
+  "url": "https://openai.com/business/customer-stories/mixi-codex",
+  "note": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+  "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+  "note": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "note": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/introducing-reseller-program",
+  "title": "Introducing the reseller program for the Claude Partner Network",
+  "url": "https://claude.com/resources/articles/introducing-reseller-program",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/make-widgets",
+  "title": "Make your own phone widgets with Claude",
+  "url": "https://claude.com/resources/articles/make-widgets",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/auto-model-router",
+  "title": "Introducing a model router for Claude Enterprise",
+  "url": "https://claude.com/resources/articles/auto-model-router",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-15T05:29:42-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+  "title": "Don't let infrastructure slow down your agent build",
+  "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-15T05:29:42-05:00"
+ }
+]
