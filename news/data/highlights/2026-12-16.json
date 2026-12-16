@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T15:50:45-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Don't let infrastructure slow down your agent build",
+   "title": "Don't let infrastructure slow down your agent build",
+   "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+   "why": "Claude Blog 新文章",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "claude-blog",
+     "name": "Claude Blog",
+     "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+     "title": "Don't let infrastructure slow down your agent build"
+    }
+   ]
+  },
+  {
+   "title_zh": "Rethinking Claude Code best practices",
+   "title": "Rethinking Claude Code best practices",
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "why": "Claude Developer Blog 新文章",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "claude-dev",
+     "name": "Claude Developer Blog",
+     "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+     "title": "Rethinking Claude Code best practices"
+    }
+   ]
+  },
+  {
+   "title_zh": "AI use is accelerating. So is the gap between companies.",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "why": "Enterprise AI use more than doubled in 2026, and agents spre…",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "openai",
+     "name": "OpenAI News",
+     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "title": "AI use is accelerating. So is the gap between companies."
+    }
+   ]
+  },
+  {
+   "title_zh": "We call upon Congress to protect open source and open-weight A.I.",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "why": "HN 第 1、1138 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://openintelligence.foundation/protect-open-models/",
+     "title": "We call upon Congress to protect open source and open-weight A.I.",
+     "rank": 1,
+     "score": 1138,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "真正好用的pptx-skill",
+   "title": "真正好用的pptx-skill",
+   "url": "https://linux.do/t/topic/3373168",
+   "why": "LINUX DO 第 1；效果如下，即使豆包也可以达到这个效果 一下内容均为一句话提示搭配我的skills，基本十分钟左右就可以直出可编辑原生pp…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3373168",
+     "title": "真正好用的pptx-skill",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "openai/plugins",
+   "title": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "why": "GitHub 第 1、今日 +621★；OpenAI Plugins",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/openai/plugins",
+     "title": "openai/plugins",
+     "rank": 1,
+     "score": 621,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "why": "HF 模型 第 1、❤3196",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "rank": 1,
+     "score": 3196,
+     "score_kind": "likes"
+    }
+   ]
+  }
+ ]
+}
