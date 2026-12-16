@@ -50,6 +50,10 @@
   ],
   "last_new": "2026-12-12",
   "alerted": [
+   "https://openai.com/index/the-judgement-bubble",
+   "https://openai.com/index/dynamic-weird-machine-programming",
+   "https://openai.com/index/enterprise-ai-in-2027",
+   "https://openai.com/business/customer-stories/meesho-code-review-codex",
    "https://openai.com/index/norad-tracks-santa-2026",
    "https://openai.com/index/meet-skydive",
    "https://openai.com/index/preserving-human-understanding",
@@ -75,7 +79,10 @@
    "/news/donating-agent-skills-to-the-agentic-ai-foundation"
   ],
   "last_new": "2026-12-11",
-  "alerted": []
+  "alerted": [
+   "/news/disrupting-deceptive-recruitment-russia",
+   "/news/policy-principles-embedded-evaluators"
+  ]
  },
  "claude-blog": {
   "seen": [
@@ -111,6 +118,7 @@
   ],
   "last_new": "2026-12-12",
   "alerted": [
+   "https://claude.com/resources/articles/salesforce-in-claude",
    "https://claude.com/resources/articles/introducing-reseller-program",
    "https://claude.com/resources/articles/make-widgets",
    "https://claude.com/resources/articles/auto-model-router",

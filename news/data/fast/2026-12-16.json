@@ -1,0 +1,65 @@
+[
+ {
+  "id": "https://openai.com/index/the-judgement-bubble",
+  "title": "The judgement bubble",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "note": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-16T01:17:34-05:00"
+ },
+ {
+  "id": "https://openai.com/index/dynamic-weird-machine-programming",
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "note": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previous",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-16T01:17:34-05:00"
+ },
+ {
+  "id": "https://openai.com/index/enterprise-ai-in-2027",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "note": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-16T01:17:34-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "note": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-16T01:17:34-05:00"
+ },
+ {
+  "id": "/news/disrupting-deceptive-recruitment-russia",
+  "title": "Disrupting a deceptive recruitment operation",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "note": "",
+  "source": "anthropic",
+  "name": "Anthropic News",
+  "time": "2026-12-16T01:17:34-05:00"
+ },
+ {
+  "id": "/news/policy-principles-embedded-evaluators",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "note": "",
+  "source": "anthropic",
+  "name": "Anthropic News",
+  "time": "2026-12-16T01:17:34-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/salesforce-in-claude",
+  "title": "Bringing Salesforce into Claude",
+  "url": "https://claude.com/resources/articles/salesforce-in-claude",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-16T01:17:34-05:00"
+ }
+]
