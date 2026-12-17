@@ -1,0 +1,29 @@
+[
+ {
+  "id": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "title": "How the Claude Code team uses Artifacts",
+  "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-17T04:19:25-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+  "title": "Advancing Claude for Microsoft 365",
+  "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-17T04:19:25-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+  "title": "Let users sign up and connect to your plugin with their Claude account",
+  "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-17T04:19:25-05:00"
+ }
+]
