@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T12:43:22-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "How the Claude Code team uses Artifacts",
+   "title": "How the Claude Code team uses Artifacts",
+   "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+   "why": "Claude Blog 新文章",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "claude-blog",
+     "name": "Claude Blog",
+     "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+     "title": "How the Claude Code team uses Artifacts"
+    }
+   ]
+  },
+  {
+   "title_zh": "I don't want your goddamn Claude output",
+   "title": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "why": "HN 第 3、1731 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://news.ycombinator.com/item?id=50927814",
+     "title": "I don't want your goddamn Claude output",
+     "rank": 3,
+     "score": 1731,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "PerfectTed is making AI everyone’s advantage",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "why": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI A…",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "openai",
+     "name": "OpenAI News",
+     "url": "https://openai.com/business/customer-stories/perfectted",
+     "title": "PerfectTed is making AI everyone’s advantage"
+    }
+   ]
+  },
+  {
+   "title_zh": "BytePiece 1.0.0：通往高阶分词之路",
+   "title": "BytePiece 1.0.0：通往高阶分词之路",
+   "url": "https://kexue.fm/archives/12052",
+   "why": "这篇文章主要分享一个进展：BytePiece正式来到1.0.0版，完成一个大版本号的跨越。之所以直接从0.9.4跳转到1…",
+   "tag": "论文",
+   "sources": [
+    {
+     "source": "kexue",
+     "name": "科学空间（苏剑林）",
+     "url": "https://kexue.fm/archives/12052",
+     "title": "BytePiece 1.0.0：通往高阶分词之路"
+    }
+   ]
+  },
+  {
+   "title_zh": "openai/plugins",
+   "title": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "why": "GitHub 第 1、今日 +1238★；OpenAI Plugins",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/openai/plugins",
+     "title": "openai/plugins",
+     "rank": 1,
+     "score": 1238,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "安娜的档案 Anna's Archive 就此停运",
+   "title": "安娜的档案 Anna's Archive 就此停运",
+   "url": "https://linux.do/t/topic/3375536",
+   "why": "LINUX DO 第 1；我们目前已无法访问服务器，原因似乎与执法行动有关。志愿者团队的成员都没事，但我们既无法使用服务器，也无法访问数据，已经没…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3375536",
+     "title": "安娜的档案 Anna's Archive 就此停运",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "why": "HF 模型 第 1、❤3495",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "rank": 1,
+     "score": 3495,
+     "score_kind": "likes"
+    }
+   ]
+  }
+ ]
+}
