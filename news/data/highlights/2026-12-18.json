@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T12:27:08-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "mattpocock/skills",
+   "title": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "why": "GitHub 第 1、今日 +1242★；Skills for Real Engineers. Straight from my .agents director…",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/mattpocock/skills",
+     "title": "mattpocock/skills",
+     "rank": 1,
+     "score": 1242,
+     "score_kind": "stars"
+    },
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/google-gemini/gemini-skills",
+     "title": "google-gemini/gemini-skills",
+     "rank": 5,
+     "score": 711,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "How to evaluate new models: four best practices from six teams",
+   "title": "How to evaluate new models: four best practices from six teams",
+   "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+   "why": "Claude Blog 新文章",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "claude-blog",
+     "name": "Claude Blog",
+     "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+     "title": "How to evaluate new models: four best practices from six teams"
+    }
+   ]
+  },
+  {
+   "title_zh": "Mistral 5 Nano and Flash",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "why": "HN 第 1、1578 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "title": "Mistral 5 Nano and Flash",
+     "rank": 1,
+     "score": 1578,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "How we built Intelligent UI in ChatGPT",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "why": "Learn how OpenAI built Intelligent UI in ChatGPT using a new…",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "openai",
+     "name": "OpenAI News",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui",
+     "title": "How we built Intelligent UI in ChatGPT"
+    }
+   ]
+  },
+  {
+   "title_zh": "【小事情】优化社区搜索功能",
+   "title": "【小事情】优化社区搜索功能",
+   "url": "https://linux.do/t/topic/3383000",
+   "why": "LINUX DO 第 1；从 直接一脚踩爆一管牙膏 继续讨论： 一个小的优化点，就简单说一下。 借助扩容之力，我们对社区的搜索功能做了两点优化： …",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3383000",
+     "title": "【小事情】优化社区搜索功能",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "why": "HF 模型 第 1、❤3734",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "rank": 1,
+     "score": 3734,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "harness-hub/harness-leaderboard",
+   "title": "harness-hub/harness-leaderboard",
+   "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+   "why": "HF Spaces 第 1、❤909",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+     "title": "harness-hub/harness-leaderboard",
+     "rank": 1,
+     "score": 909,
+     "score_kind": "likes"
+    }
+   ]
+  }
+ ]
+}
