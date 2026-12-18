@@ -58,7 +58,8 @@
    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
    "https://openai.com/business/customer-stories/hebbia"
   ],
-  "last_new": "2026-12-17"
+  "last_new": "2026-12-17",
+  "alerted": []
  },
  "anthropic": {
   "seen": [
@@ -78,7 +79,8 @@
    "/news/donating-agent-skills-to-the-agentic-ai-foundation",
    "/news/s1-sec"
   ],
-  "last_new": "2026-12-16"
+  "last_new": "2026-12-16",
+  "alerted": []
  },
  "claude-blog": {
   "seen": [
@@ -121,7 +123,14 @@
    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
   ],
-  "last_new": "2026-12-17"
+  "last_new": "2026-12-17",
+  "alerted": [
+   "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+   "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+   "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+   "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+   "https://claude.com/resources/articles/talk-instead-of-type"
+  ]
  },
  "claude-dev": {
   "seen": [
@@ -138,7 +147,8 @@
    "/blog/building-effective-agent-automations/",
    "/blog/getting-started-with-claude-code-mods/"
   ],
-  "last_new": "2026-12-16"
+  "last_new": "2026-12-16",
+  "alerted": []
  },
  "kexue": {
   "seen": [
