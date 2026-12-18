@@ -43,5 +43,23 @@
   "source": "claude-blog",
   "name": "Claude Blog",
   "time": "2026-12-18T04:03:26-05:00"
+ },
+ {
+  "id": "https://openai.com/index/human-oversight-of-ai-research",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "note": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-18T17:35:07-05:00"
+ },
+ {
+  "id": "https://openai.com/index/faster-inference-with-etched",
+  "title": "From better models to faster inference with Etched",
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "note": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-18T17:35:07-05:00"
  }
 ]
