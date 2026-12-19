@@ -140,7 +140,11 @@
    "https://claude.com/resources/articles/salesforce-in-claude"
   ],
   "last_new": "2026-12-18",
-  "alerted": []
+  "alerted": [
+   "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+   "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+   "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+  ]
  },
  "claude-dev": {
   "seen": [
