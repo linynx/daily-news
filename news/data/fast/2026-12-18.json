@@ -61,5 +61,41 @@
   "source": "openai",
   "name": "OpenAI News",
   "time": "2026-12-18T17:35:07-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "note": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-18T20:49:59-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/qodo",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "note": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-18T20:49:59-05:00"
+ },
+ {
+  "id": "/news/expanding-safeguards-ai-research",
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "note": "",
+  "source": "anthropic",
+  "name": "Anthropic News",
+  "time": "2026-12-18T20:49:59-05:00"
+ },
+ {
+  "id": "/news/safeguards",
+  "title": "Safeguards",
+  "url": "https://www.anthropic.com/news/safeguards",
+  "note": "",
+  "source": "anthropic",
+  "name": "Anthropic News",
+  "time": "2026-12-18T20:49:59-05:00"
  }
 ]
