@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T11:37:20-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "why": "OpenAI measures human oversight in AI research, tracking the…",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "openai",
+     "name": "OpenAI News",
+     "url": "https://openai.com/index/human-oversight-of-ai-research",
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+    }
+   ]
+  },
+  {
+   "title_zh": "Seven security projects for defenders to start now",
+   "title": "Seven security projects for defenders to start now",
+   "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+   "why": "Claude Blog 新文章",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "claude-blog",
+     "name": "Claude Blog",
+     "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+     "title": "Seven security projects for defenders to start now"
+    }
+   ]
+  },
+  {
+   "title_zh": "Anna's Archive Torrent Swarm Triage",
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://project-elyx.github.io/ATor/",
+   "why": "HN 第 1、1363 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://project-elyx.github.io/ATor/",
+     "title": "Anna's Archive Torrent Swarm Triage",
+     "rank": 1,
+     "score": 1363,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "聊一聊自己对l站羊毛之风的一点感受",
+   "title": "聊一聊自己对l站羊毛之风的一点感受",
+   "url": "https://linux.do/t/topic/3389759",
+   "why": "LINUX DO 第 1；rt，谈一下我对论坛现在实质上的主流内容之一，薅羊毛的感受吧。 首先我觉得佬友们对羊毛的热情之高叹为观止，有时甚至觉得三…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3389759",
+     "title": "聊一聊自己对l站羊毛之风的一点感受",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "Expanding our safeguards on AI research",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "why": "Anthropic News 新文章",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "anthropic",
+     "name": "Anthropic News",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "title": "Expanding our safeguards on AI research"
+    }
+   ]
+  },
+  {
+   "title_zh": "google/GNM",
+   "title": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "why": "GitHub 第 1、今日 +329★；An open ecosystem of parametric human models and perception …",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/google/GNM",
+     "title": "google/GNM",
+     "rank": 1,
+     "score": 329,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "why": "HF 模型 第 1、❤3979",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "rank": 1,
+     "score": 3979,
+     "score_kind": "likes"
+    }
+   ]
+  }
+ ]
+}
