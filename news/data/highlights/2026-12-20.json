@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T11:55:51-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "why": "HN 第 1、1707 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://news.ycombinator.com/item?id=50968353",
+     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+     "rank": 1,
+     "score": 1707,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "Codetik",
+   "title": "Codetik",
+   "url": "https://www.producthunt.com/products/codetik",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/codetik",
+     "title": "Codetik",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "google/GNM",
+   "title": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "why": "GitHub 第 1、今日 +1241★；An open ecosystem of parametric human models and perception …",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/google/GNM",
+     "title": "google/GNM",
+     "rank": 1,
+     "score": 1241,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "【HelloProxyPro】再次复活开门，节点蹬起来！（何须 LDC？500+节点可用）",
+   "title": "【HelloProxyPro】再次复活开门，节点蹬起来！（何须 LDC？500+节点可用）",
+   "url": "https://linux.do/t/topic/3394084",
+   "why": "LINUX DO 第 1；本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3394084",
+     "title": "【HelloProxyPro】再次复活开门，节点蹬起来！（何须 LDC？500+节点可用）",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "why": "HF 模型 第 1、❤4228",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "rank": 1,
+     "score": 4228,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "harness-hub/harness-leaderboard",
+   "title": "harness-hub/harness-leaderboard",
+   "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+   "why": "HF Spaces 第 1、❤939",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+     "title": "harness-hub/harness-leaderboard",
+     "rank": 1,
+     "score": 939,
+     "score_kind": "likes"
+    }
+   ]
+  }
+ ]
+}
