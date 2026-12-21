@@ -68,7 +68,10 @@
    "https://openai.com/index/dynamic-weird-machine-programming",
    "https://openai.com/business/customer-stories/perfectted"
   ],
-  "last_new": "2026-12-21"
+  "last_new": "2026-12-21",
+  "alerted": [
+   "https://openai.com/index/introducing-gpt-6-2-cyber"
+  ]
  },
  "anthropic": {
   "seen": [
@@ -91,7 +94,8 @@
    "/news/anthropic-prices-initial-public-offering",
    "/news/expanding-partnership-gsa"
   ],
-  "last_new": "2026-12-21"
+  "last_new": "2026-12-21",
+  "alerted": []
  },
  "claude-blog": {
   "seen": [
@@ -142,7 +146,8 @@
    "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
    "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
   ],
-  "last_new": "2026-12-19"
+  "last_new": "2026-12-19",
+  "alerted": []
  },
  "claude-dev": {
   "seen": [
@@ -160,7 +165,8 @@
    "/blog/claude-code-in-the-cloud/",
    "/blog/solving-code-review-at-anthropic/"
   ],
-  "last_new": "2026-12-21"
+  "last_new": "2026-12-21",
+  "alerted": []
  },
  "kexue": {
   "seen": [
