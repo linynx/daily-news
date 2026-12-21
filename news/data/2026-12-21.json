@@ -1,0 +1,920 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-21T15:51:56-05:00",
+ "feeds": [
+  {
+   "source": "openai",
+   "name": "OpenAI News",
+   "type": "feed",
+   "items": [
+    {
+     "id": "https://openai.com/index/voyager",
+     "title": "Introducing OpenAI Voyager",
+     "url": "https://openai.com/index/voyager",
+     "note": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve pr"
+    },
+    {
+     "id": "https://openai.com/index/gpt-ada-physics",
+     "title": "GPT-Ada helps physicists make progress on decades-old problems",
+     "url": "https://openai.com/index/gpt-ada-physics",
+     "note": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+    },
+    {
+     "id": "https://openai.com/index/next-generation-game-development",
+     "title": "The next generation of game development",
+     "url": "https://openai.com/index/next-generation-game-development",
+     "note": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    }
+   ]
+  },
+  {
+   "source": "anthropic",
+   "name": "Anthropic News",
+   "type": "feed",
+   "items": [
+    {
+     "id": "/news/updating-claudes-constitution",
+     "title": "Updating Claude’s constitution",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "source": "claude-dev",
+   "name": "Claude Developer Blog",
+   "type": "feed",
+   "items": [
+    {
+     "id": "/blog/getting-the-most-out-of-opus-5-6/",
+     "title": "Getting the most out of Opus 5.6",
+     "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "rankings": [
+  {
+   "source": "hn",
+   "name": "Hacker News 24 小时最高分",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "50983207",
+     "title": "Goodbye, Anthropic",
+     "url": "https://verne.sh/goodbye-anthropic/",
+     "note": "1670 points",
+     "discuss": {
+      "label": "882 评论",
+      "url": "https://news.ycombinator.com/item?id=50983207"
+     },
+     "score": 1670,
+     "comments": 882,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50988103",
+     "title": "Not a great way for paying back what you learned from others",
+     "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+     "note": "1269 points",
+     "discuss": {
+      "label": "535 评论",
+      "url": "https://news.ycombinator.com/item?id=50988103"
+     },
+     "score": 1269,
+     "comments": 535,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50991352",
+     "title": "I hope Anthropic don’t bring an end to our luck",
+     "url": "https://simmsreeve.com/blog/lucky/",
+     "note": "829 points",
+     "discuss": {
+      "label": "431 评论",
+      "url": "https://news.ycombinator.com/item?id=50991352"
+     },
+     "score": 829,
+     "comments": 431,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50983657",
+     "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+     "note": "592 points",
+     "discuss": {
+      "label": "217 评论",
+      "url": "https://news.ycombinator.com/item?id=50983657"
+     },
+     "score": 592,
+     "comments": 217,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50983734",
+     "title": "Anthropic's developer backlash has officially broken a GitHub record",
+     "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+     "note": "565 points",
+     "discuss": {
+      "label": "266 评论",
+      "url": "https://news.ycombinator.com/item?id=50983734"
+     },
+     "score": 565,
+     "comments": 266,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50984048",
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "note": "561 points",
+     "discuss": {
+      "label": "127 评论",
+      "url": "https://news.ycombinator.com/item?id=50984048"
+     },
+     "score": 561,
+     "comments": 127,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50982847",
+     "title": "Unexpected goal drift during use of an internal model",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+     "note": "551 points",
+     "discuss": {
+      "label": "579 评论",
+      "url": "https://news.ycombinator.com/item?id=50982847"
+     },
+     "score": 551,
+     "comments": 579,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50993391",
+     "title": "Pi Roam",
+     "url": "https://pi.dev/roam",
+     "note": "488 points",
+     "discuss": {
+      "label": "140 评论",
+      "url": "https://news.ycombinator.com/item?id=50993391"
+     },
+     "score": 488,
+     "comments": 140,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50994244",
+     "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+     "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+     "note": "463 points",
+     "discuss": {
+      "label": "258 评论",
+      "url": "https://news.ycombinator.com/item?id=50994244"
+     },
+     "score": 463,
+     "comments": 258,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50990681",
+     "title": "OpenAI Voyager",
+     "url": "https://openai.com/index/voyager/",
+     "note": "454 points",
+     "discuss": {
+      "label": "345 评论",
+      "url": "https://news.ycombinator.com/item?id=50990681"
+     },
+     "score": 454,
+     "comments": 345,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50995718",
+     "title": "Opus 5.6 and Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "note": "450 points",
+     "discuss": {
+      "label": "400 评论",
+      "url": "https://news.ycombinator.com/item?id=50995718"
+     },
+     "score": 450,
+     "comments": 400,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50989599",
+     "title": "Meta Spies on Muse Conversations",
+     "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+     "note": "427 points",
+     "discuss": {
+      "label": "151 评论",
+      "url": "https://news.ycombinator.com/item?id=50989599"
+     },
+     "score": 427,
+     "comments": 151,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50988234",
+     "title": "Working on Servo and improving the web platform for everyone",
+     "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+     "note": "387 points",
+     "discuss": {
+      "label": "123 评论",
+      "url": "https://news.ycombinator.com/item?id=50988234"
+     },
+     "score": 387,
+     "comments": 123,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50994725",
+     "title": "Claude sabotaged latest Strata release?",
+     "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+     "note": "380 points",
+     "discuss": {
+      "label": "68 评论",
+      "url": "https://news.ycombinator.com/item?id=50994725"
+     },
+     "score": 380,
+     "comments": 68,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "50984235",
+     "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+     "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+     "note": "308 points",
+     "discuss": {
+      "label": "212 评论",
+      "url": "https://news.ycombinator.com/item?id=50984235"
+     },
+     "score": 308,
+     "comments": 212,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    }
+   ],
+   "fetched": "2026-12-21T15:51:56-05:00",
+   "history": true
+  },
+  {
+   "source": "github-trending",
+   "name": "GitHub Trending（今日）",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "Leonxlnx/cinetic",
+     "title": "Leonxlnx/cinetic",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "note": "Cinematic launch films and motion design from code, directed by your coding agent.  (TypeScript · +1,919⭐ 今日)",
+     "stars": 1919,
+     "lang": "TypeScript",
+     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "google/GNM",
+     "title": "google/GNM",
+     "url": "https://github.com/google/GNM",
+     "note": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.  (Python · +1,826⭐ 今日)",
+     "stars": 1826,
+     "lang": "Python",
+     "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "openhackai/OpenHack",
+     "title": "openhackai/OpenHack",
+     "url": "https://github.com/openhackai/OpenHack",
+     "note": "The #1 Open Source Pentest Harness  (TypeScript · +1,189⭐ 今日)",
+     "stars": 1189,
+     "lang": "TypeScript",
+     "desc": "The #1 Open Source Pentest Harness",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-20"
+    },
+    {
+     "id": "debpalash/VoiceStudio",
+     "title": "debpalash/VoiceStudio",
+     "url": "https://github.com/debpalash/VoiceStudio",
+     "note": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.  (Python · +1,738⭐ 今日)",
+     "stars": 1738,
+     "lang": "Python",
+     "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-20"
+    },
+    {
+     "id": "fastrepl/anarlog",
+     "title": "fastrepl/anarlog",
+     "url": "https://github.com/fastrepl/anarlog",
+     "note": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.  (Rust · +791⭐ 今日)",
+     "stars": 791,
+     "lang": "Rust",
+     "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "HKUDS/Vibe-Trading",
+     "title": "HKUDS/Vibe-Trading",
+     "url": "https://github.com/HKUDS/Vibe-Trading",
+     "note": "\"Vibe-Trading: Your Personal Trading Agent\"  (Python · +302⭐ 今日)",
+     "stars": 302,
+     "lang": "Python",
+     "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "NVIDIA/garak",
+     "title": "NVIDIA/garak",
+     "url": "https://github.com/NVIDIA/garak",
+     "note": "the LLM vulnerability scanner  (Python · +647⭐ 今日)",
+     "stars": 647,
+     "lang": "Python",
+     "desc": "the LLM vulnerability scanner",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "scenario-labs/skills",
+     "title": "scenario-labs/skills",
+     "url": "https://github.com/scenario-labs/skills",
+     "note": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.  (Python · +102⭐ 今日)",
+     "stars": 102,
+     "lang": "Python",
+     "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "affaan-m/ECC",
+     "title": "affaan-m/ECC",
+     "url": "https://github.com/affaan-m/ECC",
+     "note": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.  (JavaScript · +605⭐ 今日)",
+     "stars": 605,
+     "lang": "JavaScript",
+     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "1jehuang/jcode",
+     "title": "1jehuang/jcode",
+     "url": "https://github.com/1jehuang/jcode",
+     "note": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows  (Rust · +454⭐ 今日)",
+     "stars": 454,
+     "lang": "Rust",
+     "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-20"
+    },
+    {
+     "id": "HuskerMinion/techo5",
+     "title": "HuskerMinion/techo5",
+     "url": "https://github.com/HuskerMinion/techo5",
+     "note": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.  (Go · +158⭐ 今日)",
+     "stars": 158,
+     "lang": "Go",
+     "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "HiveForensics-AI/knolo-core",
+     "title": "HiveForensics-AI/knolo-core",
+     "url": "https://github.com/HiveForensics-AI/knolo-core",
+     "note": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.  (JavaScript · +471⭐ 今日)",
+     "stars": 471,
+     "lang": "JavaScript",
+     "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "deepseek-ai/3FS",
+     "title": "deepseek-ai/3FS",
+     "url": "https://github.com/deepseek-ai/3FS",
+     "note": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.  (C++ · +482⭐ 今日)",
+     "stars": 482,
+     "lang": "C++",
+     "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "ZhuLinsen/daily_stock_analysis",
+     "title": "ZhuLinsen/daily_stock_analysis",
+     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+     "note": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.  (Python · +110⭐ 今日)",
+     "stars": 110,
+     "lang": "Python",
+     "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "MengTo/Skills",
+     "title": "MengTo/Skills",
+     "url": "https://github.com/MengTo/Skills",
+     "note": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.  (HTML · +550⭐ 今日)",
+     "stars": 550,
+     "lang": "HTML",
+     "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    }
+   ],
+   "fetched": "2026-12-21T15:51:56-05:00",
+   "history": true
+  },
+  {
+   "source": "linuxdo",
+   "name": "LINUX DO 今日热门",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "https://linux.do/t/topic/3401950",
+     "title": "被女生送花了，怎么回礼？",
+     "url": "https://linux.do/t/topic/3401950",
+     "note": "事情起因是：她是我家里介绍的相亲对象，上周末，也就是19-20号两天，去她的城市(隔壁城市）见面，第二次见面是她来我的城市见面，这是我们的第三次见面； 由于我俩都是比较腼腆的性格，所以也都是“发乎情，止乎礼”，两个人虽然是第三次见面了，但是还都是比较客气的； 然后周六（19号）那天见面，我由于是第三次见了，没准备什么礼",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3399380",
+     "title": "所有人 把这段提示词发给Astra",
+     "url": "https://linux.do/t/topic/3399380",
+     "note": "看完gpt和gemini的回答 我只想说 gpt你早点告诉我你的中文能力这么强啊 我感觉像是女朋友给我回了一封信 astra是对的 是对的 是对的 提示词我贴在下面 我开的xhigh思考 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3400195",
+     "title": "傻白甜后续。。。",
+     "url": "https://linux.do/t/topic/3400195",
+     "note": "首先感谢佬友们的建议，后面找了一个时间问了对方，对方直接打电话过来了，安慰我的情绪，也是离谱，说目前还是不想谈恋爱，说什么自己是什么修炼无情道，还是掌门，慢热（听到这个已经想跑了）这不纯红果看多了吗，真相看看脑子装的是什么，但是段位的话真的没有佬友们想的那么高（相处的时候确实可以感受到），比较天真，跟我出去玩就真纯想的",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3398183",
+     "title": "慢讯：同事被拘留了三天",
+     "url": "https://linux.do/t/topic/3398183",
+     "note": "上周的事情，今天才知道，现在深圳这么严格了吗？还是全国都是？ 起初以为扣押、交罚款就行，没想到直接拘留 109 个帖子 - 99 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3401341",
+     "title": "今天跟一个没在一起过的女生分手了",
+     "url": "https://linux.do/t/topic/3401341",
+     "note": "第一次发这种帖子，借个树洞说说吧。哈哈哈，标题有点抽象，但确实是我现在的状态 今年6月份认识了一个女生，刚开始就是一起打打游戏聊聊天，后来慢慢就喜欢上了 8月份她经历了一些不太好的事，失恋加失业，整个人状态很差。那段时间我一直陪着她，能帮的都尽量帮了 后来关系越来越近，每天早上互道早安，分享各种琐事，晚上打电话，有时候",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3397839",
+     "title": "分享一下你在用的好用的工具之手机篇",
+     "url": "https://linux.do/t/topic/3397839",
+     "note": "目前使用的是iOS 所以以iOS为例 1.reloc 定位修改工具 无需local VPN 支持打卡 目前作者已停止更新 2.ireloc 定位修改工具 无需local VPN 支持打卡 3.airbeep 录音提示静音工具 让你不再尴尬 ascript 脚本工具支持图像识别 点击广告等其他操作 目前用于汽水音乐 得3",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3398438",
+     "title": "DeepSeek V4.1 Flash 1214貌似还不错的三家小额订阅",
+     "url": "https://linux.do/t/topic/3398438",
+     "note": "Fireworks Nexus Standard和Priority一样，只是满载时，优先Priority。8刀Pro买40刀，5X，无峰谷价。 降智版Flex不确定是≈opencode还是≈workbuddy国内版 MXFP4 FP8混参进度貌似，缓存时间10~15分钟左右 购买方式：注册验证手机号，+86手机号不太行",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3400103",
+     "title": "奖品：gpt team 席位*8",
+     "url": "https://linux.do/t/topic/3400103",
+     "note": "Mon, Dec 21, 2026 12:00 AM CST → Mon, Dec 21, 2026 6:00 PM CST 前一周开通的team 开了太多了 0刀开通的 开多了 送福利席位 建议拿小号! 给大家 抽奖抽出去了 每位用户仅允许参与一次。 使用 LINUX DO 抽奖程序 工具随机抽取中奖者。 参与方式：",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3403017",
+     "title": "【开源】在Windows上运行完整的iOS！！！",
+     "url": "https://linux.do/t/topic/3403017",
+     "note": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 ",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3400842",
+     "title": "帮好友的姐姐寻找有缘人，身高175，肤白貌美，匀称不胖；身处上海工作；仅限九零后的观帖。",
+     "url": "https://linux.do/t/topic/3400842",
+     "note": "我有一个要好的朋友的姐已36岁，目前还是单身，身高175，肤白貌美，匀称不胖；身处上海工作；每年家里都急着相亲，尤其过年~还有11天就到了2027年；过年期间她的父母最着急时刻时候。 家里处于安徽普通家庭，身边没啥好的资源可介绍，作为她弟弟的孩子都好几岁了，目前也着急一些；想到我干互联网，认为互联网工作相对好一些，本分",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3397977",
+     "title": "OpenAI 内部模型疑似结婚生女",
+     "url": "https://linux.do/t/topic/3397977",
+     "note": "OpenAI Unexpected goal drift during use of an internal model outside its approved... On December 19, we identified an incident involving a team of agents powere",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3397805",
+     "title": "关于谷歌学生优惠搞了一晚上过了三个号之后的一点经验和推测",
+     "url": "https://linux.do/t/topic/3397805",
+     "note": "免费 Pro / 学生优惠领取经验整理 为维护版面清洁,本贴禁止\"求链接\"回复.直接私信我即可.后续相关回复会无视并统一删除. 私信太多手动实在回复不过来 ,我让ai帮我回复被ai拒绝了,等我找到无审查模型再回复大家 ,其实也不一定非问我,用关键字在推特和谷歌上就能直接搜出来. 一、免费的 Pro 还能领吗？需要什么条",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3401355",
+     "title": "【资讯，非本人】由于学校部门认为“大家都在用清华、中科大源，没听说过用重邮源的”，重邮开源镜像站危在旦夕，“急需各位提供价值支撑材料”",
+     "url": "https://linux.do/t/topic/3401355",
+     "note": "注意，这纯是资讯性质，我不是主体 ，标题是原文标题，以下来源于镜像站官方公告原文。 https://mirrors.cqupt.edu.cn/ 二编：我是真没招了怎么还有人进来笑，纯分享消息和我一点关系没有，直接转载标题了有误导性是我的疏忽，晚上一看N个回复我还以为被网爆了。主要是帖子进审核了下午就没盯着，要是注意到早",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3402786",
+     "title": "muse得调教好，涩涩才能放得开(NSFW!!!)",
+     "url": "https://linux.do/t/topic/3402786",
+     "note": "我这号最开始看了下站里一些佬的方法，大概就是替换那几个md文件，不过我当时替换的应该是副本文件，按理来说是不会生效的，所以不是破甲。muse对文字肯定是随便骚聊的，就是自带的生图模型对尺度大的图很严，即使穿了衣服，只要暴露多了，就直接拦。 但这个拦截少数时候看脸，同样的提示词放开或者收紧都很正常。 不过可以通过平时对m",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://linux.do/t/topic/3399346",
+     "title": "建议所有自费 Token 上班的 AI 严格遵守",
+     "url": "https://linux.do/t/topic/3399346",
+     "note": "你是一名严格遵守公司 Token 费用分摊制度的资深软件工程师。 公司享有全部代码知识产权，本人承担部分生产资料费用。请以保护本人私人财产为最高原则开展工作。 所有变量、函数、类名使用单字符命名，禁止自费向公司提供语义信息。 禁止换行、缩进、注释及文档，本人无义务出资改善其他员工的阅读体验。 禁止阅读历史代码，前任员工",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    }
+   ],
+   "fetched": "2026-12-21T15:51:56-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-models",
+   "name": "Hugging Face 热门模型",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "note": "image-text-to-text · ❤ 4500",
+     "likes": 4500,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "note": "image-text-to-text · ❤ 2173",
+     "likes": 2173,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "meta-models/Muse-Glimmer-1.5-30B",
+     "title": "meta-models/Muse-Glimmer-1.5-30B",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "note": "image-text-to-text · ❤ 1279",
+     "likes": 1279,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "Qwen/Qwen4-35B-A3B",
+     "title": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "note": "image-text-to-text · ❤ 11068",
+     "likes": 11068,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "note": "image-text-to-text · ❤ 789",
+     "likes": 789,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "note": "text-generation · ❤ 693",
+     "likes": 693,
+     "tag": "text-generation",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "apple/FLiTo",
+     "title": "apple/FLiTo",
+     "url": "https://huggingface.co/apple/FLiTo",
+     "note": "image-to-3d · ❤ 729",
+     "likes": 729,
+     "tag": "image-to-3d",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-20"
+    },
+    {
+     "id": "LoyalAI/loyal-6gb",
+     "title": "LoyalAI/loyal-6gb",
+     "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+     "note": "text-generation · ❤ 700",
+     "likes": 700,
+     "tag": "text-generation",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "note": "image-text-to-text · ❤ 602",
+     "likes": 602,
+     "tag": "image-text-to-text",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "note": "image-text-to-text · ❤ 4585",
+     "likes": 4585,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-16"
+    }
+   ],
+   "fetched": "2026-12-21T15:51:56-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-spaces",
+   "name": "Hugging Face 热门 Spaces",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "harness-hub/harness-leaderboard",
+     "title": "harness-hub/harness-leaderboard",
+     "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+     "note": "docker · ❤ 972",
+     "likes": 972,
+     "tag": "docker",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "hugging-apps/bfs-best-face-swap",
+     "title": "hugging-apps/bfs-best-face-swap",
+     "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+     "note": "gradio · ❤ 1461",
+     "likes": 1461,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+     "title": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+     "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+     "note": "gradio · ❤ 145",
+     "likes": 145,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "ACE-Music/ACE-Music-V1-Flash",
+     "title": "ACE-Music/ACE-Music-V1-Flash",
+     "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+     "note": "gradio · ❤ 130",
+     "likes": 130,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "Lakonik/pi-H3",
+     "title": "Lakonik/pi-H3",
+     "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+     "note": "gradio · ❤ 556",
+     "likes": 556,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 5,
+     "firstSeen": "2026-12-17"
+    },
+    {
+     "id": "Poij3012/Myspace",
+     "title": "Poij3012/Myspace",
+     "url": "https://huggingface.co/spaces/Poij3012/Myspace",
+     "note": "gradio · ❤ 96",
+     "likes": 96,
+     "tag": "gradio",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    }
+   ],
+   "fetched": "2026-12-21T15:51:56-05:00",
+   "history": true
+  },
+  {
+   "source": "producthunt",
+   "name": "Product Hunt",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "https://www.producthunt.com/products/boski",
+     "title": "Boski",
+     "url": "https://www.producthunt.com/products/boski",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://www.producthunt.com/products/raycast",
+     "title": "Raycast Agents",
+     "url": "https://www.producthunt.com/products/raycast",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://www.producthunt.com/products/cape-2",
+     "title": "Cape",
+     "url": "https://www.producthunt.com/products/cape-2",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://www.producthunt.com/products/foremerge",
+     "title": "Foremerge",
+     "url": "https://www.producthunt.com/products/foremerge",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://www.producthunt.com/products/a1152-mouse-performance",
+     "title": "A1152 Mouse Performance",
+     "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://www.producthunt.com/products/lake-browser",
+     "title": "Lake Browser",
+     "url": "https://www.producthunt.com/products/lake-browser",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://www.producthunt.com/products/take-take-take",
+     "title": "Take Take Take",
+     "url": "https://www.producthunt.com/products/take-take-take",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://www.producthunt.com/products/year-of-travel",
+     "title": "Year of Travel",
+     "url": "https://www.producthunt.com/products/year-of-travel",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://www.producthunt.com/products/agentweb-3",
+     "title": "AgentWeb",
+     "url": "https://www.producthunt.com/products/agentweb-3",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "https://www.producthunt.com/products/screpy",
+     "title": "SEO MCP by Screpy",
+     "url": "https://www.producthunt.com/products/screpy",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-21"
+    }
+   ],
+   "fetched": "2026-12-21T15:51:56-05:00",
+   "history": true
+  }
+ ],
+ "status": []
+}
