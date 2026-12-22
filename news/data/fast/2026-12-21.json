@@ -7,5 +7,23 @@
   "source": "openai",
   "name": "OpenAI News",
   "time": "2026-12-21T16:24:27-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "note": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-21T22:39:13-05:00"
+ },
+ {
+  "id": "/news/piloting-a-speed-limit",
+  "title": "Piloting a speed limit on AI self-improvement",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "note": "",
+  "source": "anthropic",
+  "name": "Anthropic News",
+  "time": "2026-12-21T22:39:13-05:00"
  }
 ]

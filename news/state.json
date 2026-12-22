@@ -70,6 +70,7 @@
   ],
   "last_new": "2026-12-21",
   "alerted": [
+   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "https://openai.com/index/introducing-gpt-6-2-cyber"
   ]
  },
@@ -95,7 +96,9 @@
    "/news/expanding-partnership-gsa"
   ],
   "last_new": "2026-12-21",
-  "alerted": []
+  "alerted": [
+   "/news/piloting-a-speed-limit"
+  ]
  },
  "claude-blog": {
   "seen": [
