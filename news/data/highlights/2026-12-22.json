@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22T13:50:33-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Turn ideas into physical objects with Claude 3D Builds",
+   "title": "Turn ideas into physical objects with Claude 3D Builds",
+   "url": "https://claude.com/resources/articles/claude-3d-builds",
+   "why": "Claude Blog 新文章",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "claude-blog",
+     "name": "Claude Blog",
+     "url": "https://claude.com/resources/articles/claude-3d-builds",
+     "title": "Turn ideas into physical objects with Claude 3D Builds"
+    }
+   ]
+  },
+  {
+   "title_zh": "Ask HN: Where did you move to from Claude Code",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "why": "HN 第 7、1010 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://news.ycombinator.com/item?id=51002896",
+     "title": "Ask HN: Where did you move to from Claude Code",
+     "rank": 7,
+     "score": 1010,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "NVIDIA/NOCA",
+   "title": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "why": "GitHub 第 1、今日 +2494★；NVIDIA Open Computer Agent (NOCA): a computer-use agent and …",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "title": "NVIDIA/NOCA",
+     "rank": 1,
+     "score": 2494,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "下面请欣赏短片 由Opus5.6 为您带来的 鹈鹕骑自行车",
+   "title": "下面请欣赏短片 由Opus5.6 为您带来的 鹈鹕骑自行车",
+   "url": "https://linux.do/t/topic/3404773",
+   "why": "LINUX DO 第 1；只有一句提示词 “一只骑自行车的鹈鹕，做到它能做的极限” ps 我感觉我离失业指日可待了 防御性编程已经没用了 我好焦虑…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3404773",
+     "title": "下面请欣赏短片 由Opus5.6 为您带来的 鹈鹕骑自行车",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "Opening an OpenAI Office in Canada",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "why": "OpenAI is opening an office in Toronto and hiring locally. S…",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "openai",
+     "name": "OpenAI News",
+     "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+     "title": "Opening an OpenAI Office in Canada"
+    }
+   ]
+  },
+  {
+   "title_zh": "Piloting a speed limit on AI self-improvement",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "why": "Anthropic News 新文章",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "anthropic",
+     "name": "Anthropic News",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "title": "Piloting a speed limit on AI self-improvement"
+    }
+   ]
+  },
+  {
+   "title_zh": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "why": "HF 模型 第 1、❤2353",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "rank": 1,
+     "score": 2353,
+     "score_kind": "likes"
+    }
+   ]
+  }
+ ]
+}
