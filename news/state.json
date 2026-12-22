@@ -71,7 +71,11 @@
    "https://openai.com/business/learn/codex-security-plugin-demo",
    "https://openai.com/business/customer-stories/godaddy"
   ],
-  "last_new": "2026-12-22"
+  "last_new": "2026-12-22",
+  "alerted": [
+   "https://openai.com/index/chatgpt-financial-services-updates",
+   "https://openai.com/index/openai-safety-cases-update"
+  ]
  },
  "anthropic": {
   "seen": [
@@ -95,7 +99,8 @@
    "/news/joint-statement-post-quantum-cryptography",
    "/news/ai-for-science-expands-foundations-research-institutions"
   ],
-  "last_new": "2026-12-22"
+  "last_new": "2026-12-22",
+  "alerted": []
  },
  "claude-blog": {
   "seen": [
@@ -147,7 +152,8 @@
    "https://claude.com/resources/articles/salesforce-in-claude",
    "https://claude.com/resources/articles/workload-authorization-grant"
   ],
-  "last_new": "2026-12-22"
+  "last_new": "2026-12-22",
+  "alerted": []
  },
  "claude-dev": {
   "seen": [
@@ -165,7 +171,8 @@
    "/blog/claude-code-in-the-cloud/",
    "/blog/solving-code-review-at-anthropic/"
   ],
-  "last_new": "2026-12-21"
+  "last_new": "2026-12-21",
+  "alerted": []
  },
  "kexue": {
   "seen": [

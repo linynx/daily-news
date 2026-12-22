@@ -1,0 +1,20 @@
+[
+ {
+  "id": "https://openai.com/index/chatgpt-financial-services-updates",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "note": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expande",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-22T14:47:16-05:00"
+ },
+ {
+  "id": "https://openai.com/index/openai-safety-cases-update",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "note": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-22T14:47:16-05:00"
+ }
+]
