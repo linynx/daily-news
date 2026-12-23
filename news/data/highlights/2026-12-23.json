@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T13:43:56-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Tell HN: Claude Is Stopping My Everything",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "why": "HN 第 2、1482 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://news.ycombinator.com/item?id=51019938",
+     "title": "Tell HN: Claude Is Stopping My Everything",
+     "rank": 2,
+     "score": 1482,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "NVIDIA/NOCA",
+   "title": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "why": "GitHub 第 1、今日 +2976★；NVIDIA Open Computer Agent (NOCA): a computer-use agent and …",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "title": "NVIDIA/NOCA",
+     "rank": 1,
+     "score": 2976,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "Claude 3D Builds",
+   "title": "Claude 3D Builds",
+   "url": "https://www.producthunt.com/products/claude",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/claude",
+     "title": "Claude 3D Builds",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "Animating worlds",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "why": "A deeper preview of how artists can use AI to create and ref…",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "openai",
+     "name": "OpenAI News",
+     "url": "https://openai.com/index/animating-worlds",
+     "title": "Animating worlds"
+    }
+   ]
+  },
+  {
+   "title_zh": "【成吨更新】社区官方 iOS App 更新至 1.0.6",
+   "title": "【成吨更新】社区官方 iOS App 更新至 1.0.6",
+   "url": "https://linux.do/t/topic/3412507",
+   "why": "LINUX DO 第 1；时隔一个月， 1.0.6 版本终于可以与大家见面。时间跨度大，更新的内容也多。 先说说 1.0.6 版本都更新了什么： …",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3412507",
+     "title": "【成吨更新】社区官方 iOS App 更新至 1.0.6",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "why": "HF 模型 第 1、❤2505",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "rank": 1,
+     "score": 2505,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "OpenEvals/local-llm-leaderboard",
+   "title": "OpenEvals/local-llm-leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "why": "HF Spaces 第 1、❤648",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "rank": 1,
+     "score": 648,
+     "score_kind": "likes"
+    }
+   ]
+  }
+ ]
+}
