@@ -74,7 +74,10 @@
    "https://openai.com/index/combatting-adversarial-distillation",
    "https://openai.com/business/customer-stories/qodo"
   ],
-  "last_new": "2026-12-23"
+  "last_new": "2026-12-23",
+  "alerted": [
+   "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  ]
  },
  "anthropic": {
   "seen": [
@@ -98,7 +101,8 @@
    "/news/risk-report-updates",
    "/news/public-benefit-fund"
   ],
-  "last_new": "2026-12-22"
+  "last_new": "2026-12-22",
+  "alerted": []
  },
  "claude-blog": {
   "seen": [
@@ -150,7 +154,8 @@
    "https://claude.com/resources/articles/make-widgets",
    "https://claude.com/resources/articles/self-hosted-claude-managed-agents"
   ],
-  "last_new": "2026-12-22"
+  "last_new": "2026-12-22",
+  "alerted": []
  },
  "claude-dev": {
   "seen": [
@@ -168,7 +173,8 @@
    "/blog/getting-started-with-claude-code-mods/",
    "/blog/solving-code-review-at-anthropic/"
   ],
-  "last_new": "2026-12-21"
+  "last_new": "2026-12-21",
+  "alerted": []
  },
  "kexue": {
   "seen": [
