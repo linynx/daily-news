@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T13:23:04-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "A Sonnet for Another Machine",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "why": "OpenAI investigates unexpected creative and social behaviors…",
+   "tag": "官方",
+   "sources": [
+    {
+     "source": "openai",
+     "name": "OpenAI News",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+     "title": "A Sonnet for Another Machine"
+    }
+   ]
+  },
+  {
+   "title_zh": "Judge bans Meta glasses in the Netherlands",
+   "title": "Judge bans Meta glasses in the Netherlands",
+   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "why": "HN 第 1、1179 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+     "title": "Judge bans Meta glasses in the Netherlands",
+     "rank": 1,
+     "score": 1179,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "why": "GitHub 第 1、今日 +1267★；An AI skill that provides design intelligence for building p…",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "rank": 1,
+     "score": 1267,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "分享几个让 AI 编程少走弯路的提示词，顺便抄抄佬友们的作业",
+   "title": "分享几个让 AI 编程少走弯路的提示词，顺便抄抄佬友们的作业",
+   "url": "https://linux.do/t/topic/3420988",
+   "why": "LINUX DO 第 1；最近一直在折腾各种 AI 编程工具，突然发现一个问题： 同样的模型，不同的使用方式，出来的效果差距是真的大。 ​ 尤其是…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3420988",
+     "title": "分享几个让 AI 编程少走弯路的提示词，顺便抄抄佬友们的作业",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "why": "HF 模型 第 1、❤2637",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "rank": 1,
+     "score": 2637,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "OpenEvals/local-llm-leaderboard",
+   "title": "OpenEvals/local-llm-leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "why": "HF Spaces 第 1、❤896",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "rank": 1,
+     "score": 896,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "Fastdive",
+   "title": "Fastdive",
+   "url": "https://www.producthunt.com/products/fastdive",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/fastdive",
+     "title": "Fastdive",
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
