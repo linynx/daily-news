@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T13:24:35-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "why": "HN 第 4、508 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://github.com/openai/codex/issues/70477",
+     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+     "rank": 4,
+     "score": 508,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "ccch1mneyyy/dsh-Go",
+   "title": "ccch1mneyyy/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "why": "GitHub 第 1、今日 +2386★；dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agen…",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "title": "ccch1mneyyy/dsh-Go",
+     "rank": 1,
+     "score": 2386,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "meta-models/Muse-Glimmer-1.5-30B",
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "why": "HF 模型 第 1、❤1897",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "title": "meta-models/Muse-Glimmer-1.5-30B",
+     "rank": 1,
+     "score": 1897,
+     "score_kind": "likes"
+    },
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "rank": 7,
+     "score": 947,
+     "score_kind": "likes"
+    },
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "rank": 8,
+     "score": 1092,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "【51周】周五了来点轻松的，抽个 Premium 名额",
+   "title": "【51周】周五了来点轻松的，抽个 Premium 名额",
+   "url": "https://linux.do/t/topic/3426537",
+   "why": "LINUX DO 第 1；从 揭秘一下 Premium 分组 继续讨论： 上次 Premium抽奖 又是上千回复，燃烧了不少社区积分，非常好，我们…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3426537",
+     "title": "【51周】周五了来点轻松的，抽个 Premium 名额",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "OpenEvals/local-llm-leaderboard",
+   "title": "OpenEvals/local-llm-leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "why": "HF Spaces 第 1、❤1055",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "rank": 1,
+     "score": 1055,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "LangChain raven-1",
+   "title": "LangChain raven-1",
+   "url": "https://www.producthunt.com/products/langchain",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/langchain",
+     "title": "LangChain raven-1",
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}

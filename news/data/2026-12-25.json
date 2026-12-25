@@ -1,0 +1,856 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T13:24:34-05:00",
+ "feeds": [],
+ "rankings": [
+  {
+   "source": "hn",
+   "name": "Hacker News 24 小时最高分",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "51046440",
+     "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+     "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+     "note": "1296 points",
+     "discuss": {
+      "label": "387 评论",
+      "url": "https://news.ycombinator.com/item?id=51046440"
+     },
+     "score": 1296,
+     "comments": 387,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51041924",
+     "title": "Backdoor in upstream anacron since Dec 2025",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+     "note": "685 points",
+     "discuss": {
+      "label": "262 评论",
+      "url": "https://news.ycombinator.com/item?id=51041924"
+     },
+     "score": 685,
+     "comments": 262,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51048937",
+     "title": "Opus disagreed with my decisions changed my project and lied about it",
+     "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+     "note": "641 points",
+     "discuss": {
+      "label": "261 评论",
+      "url": "https://news.ycombinator.com/item?id=51048937"
+     },
+     "score": 641,
+     "comments": 261,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51042083",
+     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+     "url": "https://github.com/openai/codex/issues/70477",
+     "note": "508 points",
+     "discuss": {
+      "label": "228 评论",
+      "url": "https://news.ycombinator.com/item?id=51042083"
+     },
+     "score": 508,
+     "comments": 228,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51043148",
+     "title": "A full 0-click AirDrop chain from a TLS bug",
+     "url": "https://calif.io/research/airdrop",
+     "note": "421 points",
+     "discuss": {
+      "label": "123 评论",
+      "url": "https://news.ycombinator.com/item?id=51043148"
+     },
+     "score": 421,
+     "comments": 123,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51049398",
+     "title": "The Grug Brained Developer (2022)",
+     "url": "https://grugbrain.dev/",
+     "note": "418 points",
+     "discuss": {
+      "label": "140 评论",
+      "url": "https://news.ycombinator.com/item?id=51049398"
+     },
+     "score": 418,
+     "comments": 140,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51043296",
+     "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+     "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+     "note": "340 points",
+     "discuss": {
+      "label": "96 评论",
+      "url": "https://news.ycombinator.com/item?id=51043296"
+     },
+     "score": 340,
+     "comments": 96,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51050196",
+     "title": "Found a backdoor on my NixOS laptop",
+     "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+     "note": "335 points",
+     "discuss": {
+      "label": "208 评论",
+      "url": "https://news.ycombinator.com/item?id=51050196"
+     },
+     "score": 335,
+     "comments": 208,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51048515",
+     "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+     "url": "https://yle.fi/a/74-20264001",
+     "note": "326 points",
+     "discuss": {
+      "label": "472 评论",
+      "url": "https://news.ycombinator.com/item?id=51048515"
+     },
+     "score": 326,
+     "comments": 472,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51045612",
+     "title": "What's New in Ruby 4.1",
+     "url": "https://nithinbekal.com/posts/ruby-4-1/",
+     "note": "256 points",
+     "discuss": {
+      "label": "121 评论",
+      "url": "https://news.ycombinator.com/item?id=51045612"
+     },
+     "score": 256,
+     "comments": 121,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51045657",
+     "title": "Anacron was backdoored, what now",
+     "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+     "note": "214 points",
+     "discuss": {
+      "label": "131 评论",
+      "url": "https://news.ycombinator.com/item?id=51045657"
+     },
+     "score": 214,
+     "comments": 131,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51048325",
+     "title": "KFC Japan breach exposes up to 17.45M app accounts",
+     "url": "https://japan.kfc.co.jp/news_release/8208",
+     "note": "187 points",
+     "discuss": {
+      "label": "109 评论",
+      "url": "https://news.ycombinator.com/item?id=51048325"
+     },
+     "score": 187,
+     "comments": 109,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51045551",
+     "title": "Zerotier Data Security Incident",
+     "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+     "note": "180 points",
+     "discuss": {
+      "label": "67 评论",
+      "url": "https://news.ycombinator.com/item?id=51045551"
+     },
+     "score": 180,
+     "comments": 67,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51049880",
+     "title": "Coinbase Hack – $80M+ Stolen",
+     "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+     "note": "180 points",
+     "discuss": {
+      "label": "33 评论",
+      "url": "https://news.ycombinator.com/item?id=51049880"
+     },
+     "score": 180,
+     "comments": 33,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "51042528",
+     "title": "Roc is sans-io",
+     "url": "https://arjunbajaj.com/roc-is-sans-io/",
+     "note": "161 points",
+     "discuss": {
+      "label": "39 评论",
+      "url": "https://news.ycombinator.com/item?id=51042528"
+     },
+     "score": 161,
+     "comments": 39,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    }
+   ],
+   "fetched": "2026-12-25T13:24:34-05:00",
+   "history": true
+  },
+  {
+   "source": "github-trending",
+   "name": "GitHub Trending（今日）",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "ccch1mneyyy/dsh-Go",
+     "title": "ccch1mneyyy/dsh-Go",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "note": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。  (Dart · +2,386⭐ 今日)",
+     "stars": 2386,
+     "lang": "Dart",
+     "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "google-gemini/demolab",
+     "title": "google-gemini/demolab",
+     "url": "https://github.com/google-gemini/demolab",
+     "note": "Skills, prompts, and scripts used to build and reproduce Gemini model demos  (JavaScript · +882⭐ 今日)",
+     "stars": 882,
+     "lang": "JavaScript",
+     "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-24"
+    },
+    {
+     "id": "alibaba/open-code-review",
+     "title": "alibaba/open-code-review",
+     "url": "https://github.com/alibaba/open-code-review",
+     "note": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.  (Go · +455⭐ 今日)",
+     "stars": 455,
+     "lang": "Go",
+     "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-22"
+    },
+    {
+     "id": "mlflow/mlflow",
+     "title": "mlflow/mlflow",
+     "url": "https://github.com/mlflow/mlflow",
+     "note": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.  (Python · +95⭐ 今日)",
+     "stars": 95,
+     "lang": "Python",
+     "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "note": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.  (Python · +1,963⭐ 今日)",
+     "stars": 1963,
+     "lang": "Python",
+     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-22"
+    },
+    {
+     "id": "kalil0321/reverse-api-engineer",
+     "title": "kalil0321/reverse-api-engineer",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "note": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.  (Python · +1,522⭐ 今日)",
+     "stars": 1522,
+     "lang": "Python",
+     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-24"
+    },
+    {
+     "id": "Gamer92000/echo-dot-assist",
+     "title": "Gamer92000/echo-dot-assist",
+     "url": "https://github.com/Gamer92000/echo-dot-assist",
+     "note": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.  (C · +293⭐ 今日)",
+     "stars": 293,
+     "lang": "C",
+     "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "ccch1mneyyy/dsh-TUI",
+     "title": "ccch1mneyyy/dsh-TUI",
+     "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+     "note": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装  (TypeScript · +55⭐ 今日)",
+     "stars": 55,
+     "lang": "TypeScript",
+     "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "pydantic/monty",
+     "title": "pydantic/monty",
+     "url": "https://github.com/pydantic/monty",
+     "note": "A secure Python sandbox, written in Rust, for code written by AI.  (Rust · +281⭐ 今日)",
+     "stars": 281,
+     "lang": "Rust",
+     "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "armanlife/arman-vpn-client",
+     "title": "armanlife/arman-vpn-client",
+     "url": "https://github.com/armanlife/arman-vpn-client",
+     "note": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.  (Go · +396⭐ 今日)",
+     "stars": 396,
+     "lang": "Go",
+     "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "thesysdev/openui",
+     "title": "thesysdev/openui",
+     "url": "https://github.com/thesysdev/openui",
+     "note": "The Open Standard for Generative UI  (TypeScript · +301⭐ 今日)",
+     "stars": 301,
+     "lang": "TypeScript",
+     "desc": "The Open Standard for Generative UI",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "BerriAI/litellm",
+     "title": "BerriAI/litellm",
+     "url": "https://github.com/BerriAI/litellm",
+     "note": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]  (Python · +267⭐ 今日)",
+     "stars": 267,
+     "lang": "Python",
+     "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-24"
+    },
+    {
+     "id": "0x0funky/agent-sprite-forge",
+     "title": "0x0funky/agent-sprite-forge",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "note": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.  (Python · +127⭐ 今日)",
+     "stars": 127,
+     "lang": "Python",
+     "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "pingdotgg/t3code",
+     "title": "pingdotgg/t3code",
+     "url": "https://github.com/pingdotgg/t3code",
+     "note": "The best way to control Claude Code, Codex and more from any computer or phone  (TypeScript · +1,283⭐ 今日)",
+     "stars": 1283,
+     "lang": "TypeScript",
+     "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-24"
+    }
+   ],
+   "fetched": "2026-12-25T13:24:34-05:00",
+   "history": true
+  },
+  {
+   "source": "linuxdo",
+   "name": "LINUX DO 今日热门",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "https://linux.do/t/topic/3426537",
+     "title": "【51周】周五了来点轻松的，抽个 Premium 名额",
+     "url": "https://linux.do/t/topic/3426537",
+     "note": "从 揭秘一下 Premium 分组 继续讨论： 上次 Premium抽奖 又是上千回复，燃烧了不少社区积分，非常好，我们决定每周烧一下。 刚在调试社区2026回顾功能，佬友提醒该抽奖了，一看又到了周五，那大家轻松点，抽个 Premium 名额。至于 Premium 是什么，看上面的前情帖子吧。 奖品：Premium 名",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3428847",
+     "title": "喜欢上了结过婚的女同事 怎么办",
+     "url": "https://linux.do/t/topic/3428847",
+     "note": "喜欢上了结过婚的女同事 应该是在闹离婚 每天和我有说有笑聊的很开心 人也非常好看非常精致非常有韵味 而且年纪轻轻就是已经是宝马富婆了 她应该是老公出轨了 现在要离婚 我感觉我也没有什么错吧 毕竟别人的老婆都是精挑细选的 我喜欢也正常 因为工作关系经常呆在一块 送我上下班什么的 投桃报李也顺便帮她拿相机拍点好看的照片 佬",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3431229",
+     "title": "纪念毛主席诞辰 133 周年",
+     "url": "https://linux.do/t/topic/3431229",
+     "note": "缅怀人民领袖 战无不胜的毛泽东思想万岁！ 26 个帖子 - 22 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3429643",
+     "title": "一年被点了702个笑脸，我是L站笑脸大王吗",
+     "url": "https://linux.do/t/topic/3429643",
+     "note": "还有三百个 ，何意味。 给我点笑脸的都很有品位 23 个帖子 - 21 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3428407",
+     "title": "【抽奖】抽华为 WATCH FIT 5 + 3 个小米充电宝，庆祝开源项目一周破 1 万 Star！",
+     "url": "https://linux.do/t/topic/3428407",
+     "note": "各位佬友圣诞快乐！ 上周在咱们 L 站开源了我们折腾的 AI 图文/视频复刻工具 Popost ，截至今天刚满一周，没想到仓库直接破了 1 万 Star： 【开源自荐】3个月在抖音干出近500万播放，我把团队每晚自动产22条视频图文的开源工具 Popost 拿出来 这一周收到了超多佬友的实测反馈、PR 和各种脑洞，帮我",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3429170",
+     "title": "劝大家还是戒酒吧",
+     "url": "https://linux.do/t/topic/3429170",
+     "note": "劝大家还是戒酒吧，喝酒太伤身体了，喝酒省下来的钱还可以买酒喝 58 个帖子 - 56 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3426296",
+     "title": "一个 LinuxDo 问题.jpg",
+     "url": "https://linux.do/t/topic/3426296",
+     "note": "你以为是啥 我的五词又是一句话 出来挨抽 @stevessr @stevessrbackup 备份号一起抽 全勤喵 35 个帖子 - 34 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3427940",
+     "title": "全仓allin，一把亏光，家里破产了",
+     "url": "https://linux.do/t/topic/3427940",
+     "note": "老爸把钱全都塞给一个建行亲戚，所谓帮忙完成存单任务，目前这亲戚期货已爆仓进局子，目测等毕业需要自己省吃俭用买房买车了 101 个帖子 - 59 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3427027",
+     "title": "【皮皮智绘】公益站上线模型gemini-helium/gemini-4-hydrogen/gemini-3.1-flash-image(挂了）",
+     "url": "https://linux.do/t/topic/3427027",
+     "note": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3425782",
+     "title": "【转载】Anthropic在东亚收书超850吨，扫描后全部销毁",
+     "url": "https://linux.do/t/topic/3425782",
+     "note": "12月24日，航运记录及美国法院披露文件显示，Anthropic代号“巴拿马计划”的图书采购项目已延伸至东亚，从韩国、日本及中国台湾地区购入纸质图书合计超850吨。图书运抵美国后，书脊被切除，书页送入扫描仪，数字化内容交给Anthropic，纸质原件销毁。Meta也有类似计划，美法院解封文件显示其曾计划采购并数字化多达",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3427853",
+     "title": "还有这种赚钱路子？苹果手机被偷，淘宝店家通知我报警抓小偷找回手机？",
+     "url": "https://linux.do/t/topic/3427853",
+     "note": "说一个挺搞笑的事情，我老婆闺蜜出去玩的时候，在青海那边手机被顺道就溜走了，这都过了大半年了，突然有个人加她微信，说找到她手机了，让她赶紧配合报警，然后按照他的话术跟警察沟通，搞定之后收费。然后警察真的抓到了，还真是自己手机，手机让警察快递回自己手上了，事后给了那个人2k块钱。 弄了半天，那个人是tb上开 “解密”手机店",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3425250",
+     "title": "送自己的圣诞节礼物喵",
+     "url": "https://linux.do/t/topic/3425250",
+     "note": "圣诞节到啦，佬友们圣诞快乐喵～ 家里没有零食了，半夜又刷到很多美食视频。干脆给自己买点零食当圣诞礼物好了喵 于是… （请忽略我乱糟糟的房间喵呜 满满的5大袋喵 商家拿编织袋装的，一开门都没发现，还以为谁家垃圾丢门口了。拉开一看才发现是我的零食（诶嘿～ 吃美了，现在好幸福呀喵w 点开看 （点击了解更多详细信息） 20 个",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3430707",
+     "title": "[开源推广] Skydive 的开源版Kalino 来了（附视频），可选 DeepSeek 或 Qwen4 驱动",
+     "url": "https://linux.do/t/topic/3430707",
+     "note": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 ",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3429137",
+     "title": "我与我的初恋（三补）",
+     "url": "https://linux.do/t/topic/3429137",
+     "note": "讲讲这250天的经历，因为前两天分手了，且看到站里别的帖子，有感而发 2020年2月份我读初三，在家上网课，打发时间的东西有几个，刺激战场，酗酒，爆浆和QQ扩列。有天晚上我在QQ扩列上和x聊了起来，后面我们加了好友。当时我15岁，她小我两岁。我和x网恋了大概半年，后面因为我不记得的原因互删了。由于我和她热恋期给她发过邮",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://linux.do/t/topic/3430493",
+     "title": "【Lindo】为什么能直连L站？什么原理？几张图说清楚",
+     "url": "https://linux.do/t/topic/3430493",
+     "note": "【开源：Lindo】Linux do 安卓 / 鸿蒙 Next！Win / Mac / Linux 端！终于可以和大家见面了！！ 【Lindo】Linux Do 鸿蒙Next客户端（直连无需梯子） APPTest【预约名额】 最近经常遇到佬友在问直连是什么原理？ 实际上并非黑科技 Doh + Ech 也算是老生常谈了，",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    }
+   ],
+   "fetched": "2026-12-25T13:24:34-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-models",
+   "name": "Hugging Face 热门模型",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "meta-models/Muse-Glimmer-1.5-30B",
+     "title": "meta-models/Muse-Glimmer-1.5-30B",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "note": "image-text-to-text · ❤ 1897",
+     "likes": 1897,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 7,
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "note": "image-text-to-text · ❤ 2755",
+     "likes": 2755,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 8,
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "note": "text-generation · ❤ 1080",
+     "likes": 1080,
+     "tag": "text-generation",
+     "mark": "streak",
+     "streak": 5,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "note": "image-text-to-text · ❤ 5089",
+     "likes": 5089,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 10,
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "zai-org/GLM-5.4",
+     "title": "zai-org/GLM-5.4",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "note": "text-generation · ❤ 840",
+     "likes": 840,
+     "tag": "text-generation",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-24"
+    },
+    {
+     "id": "Qwen/Qwen4-35B-A3B",
+     "title": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "note": "image-text-to-text · ❤ 11702",
+     "likes": 11702,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 10,
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "note": "image-text-to-text · ❤ 947",
+     "likes": 947,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 5,
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "note": "image-text-to-text · ❤ 1092",
+     "likes": 1092,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-23"
+    },
+    {
+     "id": "apple/FLiTo",
+     "title": "apple/FLiTo",
+     "url": "https://huggingface.co/apple/FLiTo",
+     "note": "image-to-3d · ❤ 1020",
+     "likes": 1020,
+     "tag": "image-to-3d",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-20"
+    },
+    {
+     "id": "Lightricks/LTX-2.5",
+     "title": "Lightricks/LTX-2.5",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5",
+     "note": "image-to-video · ❤ 17239",
+     "likes": 17239,
+     "tag": "image-to-video",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    }
+   ],
+   "fetched": "2026-12-25T13:24:34-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-spaces",
+   "name": "Hugging Face 热门 Spaces",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "note": "static · ❤ 1055",
+     "likes": 1055,
+     "tag": "static",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-23"
+    },
+    {
+     "id": "harness-hub/harness-leaderboard",
+     "title": "harness-hub/harness-leaderboard",
+     "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+     "note": "docker · ❤ 1083",
+     "likes": 1083,
+     "tag": "docker",
+     "mark": "streak",
+     "streak": 10,
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+     "title": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+     "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+     "note": "gradio · ❤ 260",
+     "likes": 260,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 8,
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "facebook/ActionMeshV2",
+     "title": "facebook/ActionMeshV2",
+     "url": "https://huggingface.co/spaces/facebook/ActionMeshV2",
+     "note": "gradio · ❤ 124",
+     "likes": 124,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-22"
+    },
+    {
+     "id": "Poij3012/Myspace",
+     "title": "Poij3012/Myspace",
+     "url": "https://huggingface.co/spaces/Poij3012/Myspace",
+     "note": "gradio · ❤ 202",
+     "likes": 202,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-24"
+    },
+    {
+     "id": "hugging-apps/bfs-best-face-swap",
+     "title": "hugging-apps/bfs-best-face-swap",
+     "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+     "note": "gradio · ❤ 1541",
+     "likes": 1541,
+     "tag": "gradio",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    }
+   ],
+   "fetched": "2026-12-25T13:24:34-05:00",
+   "history": true
+  },
+  {
+   "source": "producthunt",
+   "name": "Product Hunt",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "https://www.producthunt.com/products/langchain",
+     "title": "LangChain raven-1",
+     "url": "https://www.producthunt.com/products/langchain",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://www.producthunt.com/products/hunted-space",
+     "title": "Hunted Space 3",
+     "url": "https://www.producthunt.com/products/hunted-space",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://www.producthunt.com/products/bun-4",
+     "title": "Bun 1.5",
+     "url": "https://www.producthunt.com/products/bun-4",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://www.producthunt.com/products/comilla",
+     "title": "Comilla",
+     "url": "https://www.producthunt.com/products/comilla",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://www.producthunt.com/products/chatgpt",
+     "title": "Sound Generation in ChatGPT and Codex",
+     "url": "https://www.producthunt.com/products/chatgpt",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://www.producthunt.com/products/vercel",
+     "title": "Vercel Drives",
+     "url": "https://www.producthunt.com/products/vercel",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://www.producthunt.com/products/neutrino-2",
+     "title": "Neutrino-2",
+     "url": "https://www.producthunt.com/products/neutrino-2",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://www.producthunt.com/products/hey-mint",
+     "title": "Hey Mint",
+     "url": "https://www.producthunt.com/products/hey-mint",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://www.producthunt.com/products/diffkind",
+     "title": "Diffkind",
+     "url": "https://www.producthunt.com/products/diffkind",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    },
+    {
+     "id": "https://www.producthunt.com/products/fixa-dev",
+     "title": "Fixa 2.0",
+     "url": "https://www.producthunt.com/products/fixa-dev",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-25"
+    }
+   ],
+   "fetched": "2026-12-25T13:24:34-05:00",
+   "history": true
+  }
+ ],
+ "status": []
+}
