@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-26",
+ "generated": "2026-12-26T12:24:53-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Freenet 1.0",
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "why": "HN 第 1、1324 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://freenet.org/about/news/freenet-1-0/",
+     "title": "Freenet 1.0",
+     "rank": 1,
+     "score": 1324,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "又找到一家新公司，上了一段时间，这家很不错！",
+   "title": "又找到一家新公司，上了一段时间，这家很不错！",
+   "url": "https://linux.do/t/topic/3433434",
+   "why": "LINUX DO 第 1；从 https://linux.do/t/topic/3348776 继续 又找到一家新公司，这家很不错，目前职位是AI…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3433434",
+     "title": "又找到一家新公司，上了一段时间，这家很不错！",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "meta-models/Muse-Glimmer-1.5-30B",
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "why": "HF 模型 第 1、❤1988",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "title": "meta-models/Muse-Glimmer-1.5-30B",
+     "rank": 1,
+     "score": 1988,
+     "score_kind": "likes"
+    },
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "rank": 7,
+     "score": 989,
+     "score_kind": "likes"
+    },
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "rank": 9,
+     "score": 1137,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "Thysrael/Horizon",
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "why": "GitHub 第 1、今日 +1295★；📡 Your own AI-powered news radar. Generates daily briefings …",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/Thysrael/Horizon",
+     "title": "Thysrael/Horizon",
+     "rank": 1,
+     "score": 1295,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "OpenEvals/local-llm-leaderboard",
+   "title": "OpenEvals/local-llm-leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "why": "HF Spaces 第 1、❤1160",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "rank": 1,
+     "score": 1160,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "Second Brain for AI 4.2",
+   "title": "Second Brain for AI 4.2",
+   "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+     "title": "Second Brain for AI 4.2",
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
