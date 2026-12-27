@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-27",
+ "generated": "2026-12-27T12:49:58-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "why": "HN 第 1、494 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+     "rank": 1,
+     "score": 494,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "Thysrael/Horizon",
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "why": "GitHub 第 1、今日 +1578★；📡 Your own AI-powered news radar. Generates daily briefings …",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/Thysrael/Horizon",
+     "title": "Thysrael/Horizon",
+     "rank": 1,
+     "score": 1578,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "1227谷歌学生认证美区手搓秒过方案经验",
+   "title": "1227谷歌学生认证美区手搓秒过方案经验",
+   "url": "https://linux.do/t/topic/3436213",
+   "why": "LINUX DO 第 1；26.1.26整得，12月中旬邮件发了说给我免费在来一年我订阅了以后没几天又收到邮件说让我27年1.26之前完成学生认证…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3436213",
+     "title": "1227谷歌学生认证美区手搓秒过方案经验",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "zai-org/GLM-5.4",
+   "title": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "why": "HF 模型 第 1、❤1017",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "title": "zai-org/GLM-5.4",
+     "rank": 1,
+     "score": 1017,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "OpenEvals/local-llm-leaderboard",
+   "title": "OpenEvals/local-llm-leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "why": "HF Spaces 第 1、❤1281",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "rank": 1,
+     "score": 1281,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "whatthefuck.in",
+   "title": "whatthefuck.in",
+   "url": "https://www.producthunt.com/products/whatthefuck-in",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/whatthefuck-in",
+     "title": "whatthefuck.in",
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
