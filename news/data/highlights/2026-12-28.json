@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T17:02:06-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "why": "HN 第 1、2713 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "rank": 1,
+     "score": 2713,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "0x0funky/agent-sprite-forge",
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "why": "GitHub 第 1、今日 +1490★；Agent skills that turn a request into 2D game art: character…",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "title": "0x0funky/agent-sprite-forge",
+     "rank": 1,
+     "score": 1490,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "Claude Cross-Project Messaging",
+   "title": "Claude Cross-Project Messaging",
+   "url": "https://www.producthunt.com/products/claude",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/claude",
+     "title": "Claude Cross-Project Messaging",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "哈基米真好哄吧 求两句就帮我搞了学生认证",
+   "title": "哈基米真好哄吧 求两句就帮我搞了学生认证",
+   "url": "https://linux.do/t/topic/3445635",
+   "why": "LINUX DO 第 1；83 个帖子 - 69 位参与者 阅读完整话题",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3445635",
+     "title": "哈基米真好哄吧 求两句就帮我搞了学生认证",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "zai-org/GLM-5.4",
+   "title": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "why": "HF 模型 第 1、❤1184",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "title": "zai-org/GLM-5.4",
+     "rank": 1,
+     "score": 1184,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "OpenEvals/local-llm-leaderboard",
+   "title": "OpenEvals/local-llm-leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "why": "HF Spaces 第 1、❤1451",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "rank": 1,
+     "score": 1451,
+     "score_kind": "likes"
+    }
+   ]
+  }
+ ]
+}
