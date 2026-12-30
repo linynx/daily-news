@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T14:07:30-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "why": "HN 第 2、1250 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+     "rank": 2,
+     "score": 1250,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "cursor/plugins",
+   "title": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "why": "GitHub 第 1、今日 +2631★；Cursor plugin specification and official plugins",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/cursor/plugins",
+     "title": "cursor/plugins",
+     "rank": 1,
+     "score": 2631,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "人民日报一会要采访我",
+   "title": "人民日报一会要采访我",
+   "url": "https://linux.do/t/topic/3454179",
+   "why": "LINUX DO 第 1；一会两点钟参加人民日报的专访，主题是创业创新，想看看小人物的奋斗史。 还是准备了不少东西的，希望能把创业以来较好的一面展…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3454179",
+     "title": "人民日报一会要采访我",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "TelegramMessenger/TinyASR",
+   "title": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "why": "HF 模型 第 1、❤2865",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+     "title": "TelegramMessenger/TinyASR",
+     "rank": 1,
+     "score": 2865,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "OpenEvals/local-llm-leaderboard",
+   "title": "OpenEvals/local-llm-leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "why": "HF Spaces 第 1、❤1647",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "rank": 1,
+     "score": 1647,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "GitHub Copilot Automations for JetBrains",
+   "title": "GitHub Copilot Automations for JetBrains",
+   "url": "https://www.producthunt.com/products/github-copilot",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/github-copilot",
+     "title": "GitHub Copilot Automations for JetBrains",
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
