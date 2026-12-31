@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T14:35:09-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Claude Sift Beacon Evidence",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "why": "HN 第 1、1299 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "title": "Claude Sift Beacon Evidence",
+     "rank": 1,
+     "score": 1299,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "0x0funky/agent-sprite-forge",
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "why": "GitHub 第 1、今日 +1251★；Agent skills that turn a request into 2D game art: character…",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "title": "0x0funky/agent-sprite-forge",
+     "rank": 1,
+     "score": 1251,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "TelegramMessenger/TinyASR",
+   "title": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "why": "HF 模型 第 1、❤3660",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+     "title": "TelegramMessenger/TinyASR",
+     "rank": 1,
+     "score": 3660,
+     "score_kind": "likes"
+    },
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/mrfakename/tinyasr",
+     "title": "mrfakename/tinyasr",
+     "rank": 6,
+     "score": 93,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "谈谈Any-Gram的重构和拓展",
+   "title": "谈谈Any-Gram的重构和拓展",
+   "url": "https://kexue.fm/archives/12054",
+   "why": "距离上篇博客已经两周了，这次更新周期确实有点久。惭愧，这段时间笔者主要是在重构和拓展Any-Gram，并且由于笔者的强迫…",
+   "tag": "论文",
+   "sources": [
+    {
+     "source": "kexue",
+     "name": "科学空间（苏剑林）",
+     "url": "https://kexue.fm/archives/12054",
+     "title": "谈谈Any-Gram的重构和拓展"
+    }
+   ]
+  },
+  {
+   "title_zh": "思前想后，这锅还是得机房来背",
+   "title": "思前想后，这锅还是得机房来背",
+   "url": "https://linux.do/t/topic/3458137",
+   "why": "LINUX DO 第 1；佬友们，不要慌。 刚才社区挂了一会，排查之后发现了问题：一台从库服务器挂掉了，同时 discourse 的主从逻辑也有一…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3458137",
+     "title": "思前想后，这锅还是得机房来背",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "OpenEvals/local-llm-leaderboard",
+   "title": "OpenEvals/local-llm-leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "why": "HF Spaces 第 1、❤1714",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "rank": 1,
+     "score": 1714,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "Stem Fission by Meta",
+   "title": "Stem Fission by Meta",
+   "url": "https://www.producthunt.com/products/meta",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/meta",
+     "title": "Stem Fission by Meta",
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
