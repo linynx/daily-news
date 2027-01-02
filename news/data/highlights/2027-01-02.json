@@ -1,0 +1,121 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-02T12:56:34-05:00",
+ "by": "rules",
+ "summary": "",
+ "items": [
+  {
+   "title_zh": "Stewart Brand has died",
+   "title": "Stewart Brand has died",
+   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "why": "HN 第 1、837 分",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "hn",
+     "name": "Hacker News 24 小时最高分",
+     "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+     "title": "Stewart Brand has died",
+     "rank": 1,
+     "score": 837,
+     "score_kind": "score"
+    }
+   ]
+  },
+  {
+   "title_zh": "TelegramMessenger/TinyASR",
+   "title": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "why": "HF 模型 第 1、❤4475",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-models",
+     "name": "Hugging Face 热门模型",
+     "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+     "title": "TelegramMessenger/TinyASR",
+     "rank": 1,
+     "score": 4475,
+     "score_kind": "likes"
+    },
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/mrfakename/tinyasr",
+     "title": "mrfakename/tinyasr",
+     "rank": 4,
+     "score": 110,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "physicsdolphin/nv-uefi-unlocker",
+   "title": "physicsdolphin/nv-uefi-unlocker",
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "why": "GitHub 第 1、今日 +1978★；UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.)…",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "github-trending",
+     "name": "GitHub Trending（今日）",
+     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+     "title": "physicsdolphin/nv-uefi-unlocker",
+     "rank": 1,
+     "score": 1978,
+     "score_kind": "stars"
+    }
+   ]
+  },
+  {
+   "title_zh": "突然发现，开邀请码交换站被反噬了……现在我的总资产是-40000 LDC",
+   "title": "突然发现，开邀请码交换站被反噬了……现在我的总资产是-40000 LDC",
+   "url": "https://linux.do/t/topic/3467198",
+   "why": "LINUX DO 第 1；之前我在站里做了一个以 LDC 驱动的摇号码交换站 Do Exchange，本来一切都挺好的。直到这两天，我打算在站里换…",
+   "tag": "社区",
+   "sources": [
+    {
+     "source": "linuxdo",
+     "name": "LINUX DO 今日热门",
+     "url": "https://linux.do/t/topic/3467198",
+     "title": "突然发现，开邀请码交换站被反噬了……现在我的总资产是-40000 LDC",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "title_zh": "OpenEvals/local-llm-leaderboard",
+   "title": "OpenEvals/local-llm-leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "why": "HF Spaces 第 1、❤1819",
+   "tag": "开源",
+   "sources": [
+    {
+     "source": "hf-spaces",
+     "name": "Hugging Face 热门 Spaces",
+     "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+     "title": "OpenEvals/local-llm-leaderboard",
+     "rank": 1,
+     "score": 1819,
+     "score_kind": "likes"
+    }
+   ]
+  },
+  {
+   "title_zh": "Repertoire",
+   "title": "Repertoire",
+   "url": "https://www.producthunt.com/products/repertoire-2",
+   "why": "Product Hunt 第 1",
+   "tag": "产品",
+   "sources": [
+    {
+     "source": "producthunt",
+     "name": "Product Hunt",
+     "url": "https://www.producthunt.com/products/repertoire-2",
+     "title": "Repertoire",
+     "rank": 1
+    }
+   ]
+  }
+ ]
+}
